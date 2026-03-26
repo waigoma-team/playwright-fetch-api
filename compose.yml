@@ -1,0 +1,8 @@
+services:
+  playwright-fetch-api:
+    container_name: playwright-fetch-api
+    restart: unless-stopped
+    ports:
+      - "7998:7998"
+    environment:
+      - PORT=7998

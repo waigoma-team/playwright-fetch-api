@@ -2,11 +2,25 @@
 
 Playwright (Chromium headless) で URL を取得し、Markdown に変換して返す FastAPI サーバーですの。
 
-## セットアップ
+## Docker (GHCR) で起動する
+
+### GHCR イメージを使う場合 (推奨)
+
+```bash
+docker compose -f compose.yml -f compose.ghcr.yml up -d
+```
+
+### ローカルビルドする場合
+
+```bash
+docker compose -f compose.yml -f compose.build.yml up -d --build
+```
+
+## ローカルセットアップ
 
 ```bash
 pip install -r requirements.txt
-playwright install chromium
+playwright install --with-deps chromium
 ```
 
 ## 起動方法

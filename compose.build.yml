@@ -1,0 +1,6 @@
+services:
+  playwright-fetch-api:
+    image: local/playwright-fetch-api:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
